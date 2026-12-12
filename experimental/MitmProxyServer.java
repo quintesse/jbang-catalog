@@ -7,7 +7,7 @@
 //DEPS org.eclipse.jetty:jetty-client:12.1.14
 //DEPS org.eclipse.jetty:jetty-alpn-client:12.1.14
 //DEPS org.bouncycastle:bcprov-jdk18on:1.78.1
-//DEPS org.bouncycastle:bcpkix-jdk18on:1.78.1
+//DEPS org.bouncycastle:bcpkix-jdk18on:1.87
 ///FILES ca.p12
 //FILES jetty-logging.properties=jetty.props
 
