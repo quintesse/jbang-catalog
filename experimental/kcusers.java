@@ -4,7 +4,7 @@
  * Simplistic and probably very dangerous script to delete all users from a KeyCloak instance.
  */
 
-//DEPS org.keycloak:keycloak-admin-client:26.0.12
+//DEPS org.keycloak:keycloak-admin-client:26.0.13
 //DEPS org.jboss.resteasy:resteasy-client:7.0.5.Final
 
 import org.keycloak.OAuth2Constants;
